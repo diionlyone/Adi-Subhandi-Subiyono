@@ -13,7 +13,7 @@ Dataset sumber: [Wholesale Customers Data - UCI](https://archive.ics.uci.edu/dat
 
 ---
 
-## ⚙2. Algoritma
+## 2. Algoritma
 **K-Means Clustering**  
 - **Alasan Pemilihan:**  
   - Dataset tidak memiliki label → termasuk *unsupervised learning*.  
@@ -61,5 +61,5 @@ Dataset sumber: [Wholesale Customers Data - UCI](https://archive.ics.uci.edu/dat
 
 ---
 
-✍️ **Dibuat oleh:** Adi Subhandi Subiyono  
-📅 **Tahun Ajaran:** 2024/2025
+**Dibuat oleh:** Adi Subhandi Subiyono  227006516087
+**Tahun Ajaran:** 2024/2025
